@@ -55,8 +55,8 @@ public void pd() throws InterruptedException   {
 	
 	  
 }  catch (Exception e) { System.out.println("Error: " + e.getMessage());
-//   
-//
+   
+
 }}
   
 @Test(priority = 1) 
@@ -68,9 +68,12 @@ WebDriverWait wait = new WebDriverWait(driver, Duration.ofSeconds(10));
 
 WebElement button = wait.until(ExpectedConditions.elementToBeClickable(By.xpath("//button[contains(@class,'btn btn-block')]")));
 
-button.click();
+
+ button.click();
  
  
+
+
  
 }
      
